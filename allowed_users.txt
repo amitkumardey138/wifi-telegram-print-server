@@ -1,0 +1,4 @@
+# Telegram user IDs allowed to print, one per line.
+# The FIRST ID is the admin (or mark a line with: # admin).
+# Empty list: send hi to the bot, it replies with your ID - put it here first.
+# After that, new people are added automatically when the admin taps Allow.

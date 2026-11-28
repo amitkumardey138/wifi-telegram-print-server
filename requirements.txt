@@ -1,0 +1,6 @@
+flask
+waitress
+pypdf
+pypdfium2
+pillow
+pywin32; sys_platform == "win32"
