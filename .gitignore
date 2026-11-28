@@ -1,0 +1,18 @@
+# Secrets - never commit
+bot_token.txt
+sheet_token.txt
+
+# Made at runtime (local settings, logs, learned values)
+settings.json
+config.json
+print_log.db
+print_log.csv
+speed.json
+uploads/
+lo_profile/
+venv/
+__pycache__/
+*.log
+
+# Downloaded separately
+[Ss]umatra*.exe*
